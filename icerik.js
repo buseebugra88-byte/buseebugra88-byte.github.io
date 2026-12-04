@@ -26,6 +26,13 @@ window.ICERIK = {
       "aciklama": "Tez analizlerinde SPSS adımlarını, çıktıların nasıl yorumlanacağını ve teze hazır tablo ile paragrafları adım adım gösteren yardımcı."
     },
     {
+      "ad": "Nöro Atlas",
+      "grup": "Fizyoterapi ve akademi",
+      "ikon": "ikonlar/noro.png",
+      "adres": "https://buseebugra88-byte.github.io/noro-atlas/",
+      "aciklama": "Döndürülebilen 3D beyin modeliyle nöroanatomi çalışma atlası: lobları, derin yapıları ve görme, kortikospinal gibi yolları gösterir. Sınav modu ve bilgi kartları da var."
+    },
+    {
       "ad": "Çalışma Masam",
       "grup": "Fizyoterapi ve akademi",
       "ikon": "ikonlar/calisma.png",
