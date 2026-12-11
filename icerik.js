@@ -26,6 +26,13 @@ window.ICERIK = {
       "aciklama": "Tez analizlerinde SPSS adımlarını, çıktıların nasıl yorumlanacağını ve teze hazır tablo ile paragrafları adım adım gösteren yardımcı."
     },
     {
+      "ad": "Açık İstatistik",
+      "grup": "Fizyoterapi ve akademi",
+      "ikon": "ikonlar/istatistik.png",
+      "adres": "https://buseebugra88-byte.github.io/dijital-kutuphane/istatistik/",
+      "aciklama": "SPSS'e benzer menü ve pencerelerle çalışan ücretsiz istatistik programı: t testi, ANOVA, tekrarlı ölçümler, korelasyon, regresyon, ki-kare, Cronbach alfa, ICC, Bland-Altman ve parametrik olmayan testler. Her analizde adımları, APA tablolarını ve hazır raporlama cümlesini verir; veriniz tarayıcıdan çıkmaz."
+    },
+    {
       "ad": "Nöro Atlas",
       "grup": "Fizyoterapi ve akademi",
       "ikon": "ikonlar/noro.png",
